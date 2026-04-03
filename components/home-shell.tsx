@@ -515,7 +515,7 @@ function OverviewPanel({
           ].map((item, index) => (
             <div key={index} className="rounded-[1.2rem] sm:rounded-[1.5rem] bg-bordeaux-50 p-4">
               <p className="text-sm font-semibold text-bordeaux-800">
-                {index === 0 ? t.dashboard.objectiveLabel : index === 1 ? t.dashboard.blockers : t.dashboard.questions}
+                {index === 0 ? t.dashboard.objectiveLabel : index === 1 ? t.dashboard.blockers : t.labels.questions}
               </p>
               <p className="mt-2 text-sm leading-6 text-bordeaux-900/90 break-words">{item}</p>
             </div>
